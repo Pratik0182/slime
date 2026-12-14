@@ -1,0 +1,59 @@
+[gd_scene load_steps=8 format=3 uid="uid://cusmvnhw0lvgr"]
+
+[ext_resource type="Texture2D" uid="uid://de4hg3h8ogb2c" path="res://resources/sprites/characters/slime.png" id="1_emmo1"]
+[ext_resource type="Script" path="res://script/slime.gd" id="1_yoyju"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cmam4"]
+atlas = ExtResource("1_emmo1")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l4rgs"]
+atlas = ExtResource("1_emmo1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axwfi"]
+atlas = ExtResource("1_emmo1")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vqba"]
+atlas = ExtResource("1_emmo1")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mbggf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cmam4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l4rgs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axwfi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vqba")
+}],
+"loop": true,
+"name": &"falling",
+"speed": 4.0
+}]
+
+[node name="slime" type="Area2D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_yoyju")
+
+[node name="slime_img" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_mbggf")
+animation = &"falling"
+autoplay = "falling"
+frame_progress = 0.212485
+
+[node name="slime_shape" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-4, -4, -4, -3, -5, -3, -5, -2, -6, -2, -6, 0, -7, 0, -7, 6, -6, 6, -6, 7, 6, 7, 6, 6, 7, 6, 7, 0, 6, 0, 6, -2, 5, -2, 5, -3, 4, -3, 4, -4)
+
+[node name="NumberOrigin" type="Node2D" parent="."]
+position = Vector2(2, -6)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

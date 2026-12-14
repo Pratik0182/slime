@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://p6rgtx8eqoxm"]
+
+[ext_resource type="Texture2D" uid="uid://cgeuwcqgat8rk" path="res://resources/Super Mountain Dusk Files/Super Mountain Dusk Files/Layers/sky.png" id="1_ghr3h"]
+[ext_resource type="Texture2D" uid="uid://cvtvqy8j6hm" path="res://resources/Super Mountain Dusk Files/Super Mountain Dusk Files/Layers/mountains.png" id="2_ehbwp"]
+
+[node name="Parallax" type="Node2D"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="Sky" type="ParallaxLayer" parent="ParallaxBackground"]
+texture_filter = 1
+motion_scale = Vector2(0, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Sky"]
+scale = Vector2(3.61841, 2.69841)
+texture = ExtResource("1_ghr3h")
+centered = false
+
+[node name="NearMountains" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/NearMountains"]
+texture_filter = 1
+scale = Vector2(3.61238, 2.69238)
+texture = ExtResource("2_ehbwp")
+centered = false
