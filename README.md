@@ -13,6 +13,10 @@ Import `project.godot` in **Godot 4.3**, press **F5**, then select **Play**.
 
 Use **←** and **→** to move. Hold **Space** for a higher jump or release it early to drop quickly.
 
+## Engine compatibility
+
+Tested with **Godot 4.3 stable**. The level uses two `TileMap` nodes for collision detection and scoring. Godot 4.3 still supports [`TileMap`](https://docs.godotengine.org/en/4.3/classes/class_tilemap.html), so you can play even if the editor shows a deprecation warning recommending `TileMapLayer`.
+
 ## Credits
 
 Game design and GDScript by [Pratik Kumar Singh](https://github.com/Pratik0182). Mountain backgrounds by [Luis Zuno (@ansimuz)](https://ansimuz.itch.io/). The menu and score use Public Pixel.
