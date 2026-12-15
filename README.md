@@ -4,8 +4,8 @@ Catch the slimes before they hit the platforms. Each catch earns a point, each m
 
 | Main menu | Gameplay |
 | :---: | :---: |
-| Move the mouse to shift the mountain layers. | Jump between platforms to catch falling slimes. |
-| [![Slime title screen over a mountain sunset](docs/menu.png)](docs/menu.png) | [![Player jumping towards a blue slime in the moonlit arena](docs/game.png)](docs/game.png) |
+| Move the mouse to shift the mountain layers. | Watch a run through the three-tier arena. |
+| [![Slime title screen over a mountain sunset](docs/menu.png)](docs/menu.png) | [![Gameplay clip showing jumps, falling slimes, and the score changing](docs/gameplay.gif)](docs/gameplay.gif) |
 
 ## Play locally
 
@@ -15,7 +15,7 @@ Use **←** and **→** to move. Hold **Space** for a higher jump or release it 
 
 ## Engine compatibility
 
-Tested with **Godot 4.3 stable**. The level uses two `TileMap` nodes for collision detection and scoring. Godot 4.3 still supports [`TileMap`](https://docs.godotengine.org/en/4.3/classes/class_tilemap.html), so you can play even if the editor shows a deprecation warning recommending `TileMapLayer`.
+Tested with **Godot 4.3 stable**. The arena uses separate [`TileMapLayer`](https://docs.godotengine.org/en/4.3/classes/class_tilemaplayer.html) nodes for the ground and platforms. Jump through the stone ledges from below, then land on top to intercept slimes.
 
 ## Credits
 

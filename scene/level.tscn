@@ -281,10 +281,13 @@ texture = ExtResource("4_qjusp")
 0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 1, -8, 8, 8, 8, 8, 1.125)
 1:3/0 = 0
 1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 1, -5.99816, 1.03477, -6.01569, 1.99939, -7.01539, 1.96431, -6.99785, 2.99908, -8, 2.97638, -8, 8, 8, 8)
+1:3/0/physics_layer_0/polygon_0/one_way = true
 2:3/0 = 0
 2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 1, 8, 0.875, 8, 8, -8, 8)
+2:3/0/physics_layer_0/polygon_0/one_way = true
 3:3/0 = 0
 3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 1, 5.99816, 1.03477, 6.01569, 1.99939, 7.01539, 1.96431, 6.99785, 2.99908, 8, 2.97638, 8, 8, -8, 8)
+3:3/0/physics_layer_0/polygon_0/one_way = true
 0:4/0 = 0
 0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -8, 8, 8, 8, 8, -8)
 1:4/0 = 0
@@ -332,78 +335,52 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Label" type="Label" parent="Contents/Control"]
-modulate = Color(0, 1, 0.883333, 0.498039)
-layout_mode = 1
-offset_left = 10.8
-offset_top = -158.4
-offset_right = 58.8
-offset_bottom = -135.4
-scale = Vector2(7.88979, 6.36701)
+z_index = 3
+offset_left = 118.0
+offset_top = -196.0
+offset_right = 281.0
+offset_bottom = -170.0
+theme_override_colors/font_color = Color(1, 0.87, 0.55, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.08, 0.17, 1)
+theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("1_xegxj")
-text = "0"
+theme_override_font_sizes/font_size = 12
+text = "SCORE  0"
 horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="ColorRect" type="ColorRect" parent="Contents/Control"]
-visible = false
-modulate = Color(0.0627451, 0.0941176, 0.12549, 1)
-layout_mode = 1
-anchors_preset = -1
-anchor_left = -39.3
-anchor_top = -35.74
-anchor_right = -38.3
-anchor_bottom = -34.74
-offset_left = 0.00012207
-offset_top = 0.00012207
-offset_right = 0.00012207
-offset_bottom = 0.00012207
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(175.024, 100)
-metadata/_edit_use_anchors_ = true
 
 [node name="Parallax" parent="Contents/Control" instance=ExtResource("3_f0xfq")]
 
-[node name="TileMap" type="TileMap" parent="Contents"]
+[node name="Ground" type="TileMapLayer" parent="Contents"]
+tile_map_data = PackedByteArray("AAD//wAAAgABAAQAAAABAAAAAgACAAQAAAACAAAAAgACAAQAAAADAAAAAgACAAQAAAAEAAAAAgACAAQAAAAFAAAAAgACAAQAAAAGAAAAAgACAAQAAAAHAAAAAgACAAQAAAAIAAAAAgACAAQAAAAJAAAAAgACAAQAAAAKAAAAAgACAAQAAAALAAAAAgACAAQAAAAMAAAAAgACAAQAAAANAAAAAgACAAQAAAAOAAAAAgACAAQAAAAPAAAAAgACAAQAAAAQAAAAAgACAAQAAAARAAAAAgACAAQAAAASAAAAAgACAAQAAAATAAAAAgACAAQAAAAUAAAAAgACAAQAAAAVAAAAAgACAAQAAAAAAAEAAgACAAYAAAABAAEAAgACAAYAAAACAAEAAgACAAYAAAADAAEAAgACAAYAAAAEAAEAAgACAAYAAAAFAAEAAgACAAYAAAAGAAEAAgACAAYAAAAHAAEAAgACAAYAAAAIAAEAAgACAAYAAAAJAAEAAgACAAYAAAAKAAEAAgACAAYAAAALAAEAAgACAAYAAAAMAAEAAgACAAYAAAANAAEAAgACAAYAAAAOAAEAAgACAAYAAAAPAAEAAgACAAYAAAAQAAEAAgACAAYAAAARAAEAAgACAAYAAAASAAEAAgACAAYAAAATAAEAAgACAAYAAAAUAAEAAgACAAYAAAAVAAEAAgACAAYAAAAWAAAAAgACAAQAAAAXAAAAAgACAAQAAAAYAAAAAgACAAQAAAAZAAAAAgADAAQAAAAZAAEAAgADAAYAAAAWAAEAAgACAAYAAAAXAAEAAgACAAYAAAAYAAEAAgACAAYAAAD//wEAAgABAAYAAAAAAAAAAgACAAQAAAAAAPX/AwAAAAEAAAAAAPb/AwAAAAEAAAAAAPf/AwAAAAEAAAAAAPj/AwAAAAEAAAAAAPn/AwAAAAEAAAAAAPr/AwAAAAEAAAAAAPv/AwAAAAEAAAAAAPz/AwAAAAEAAAAAAP3/AwAAAAEAAAAAAP7/AwAAAAEAAAAAAP//AwAAAAEAAAAAAAAAAwAAAAEAAAAYAPX/AwAAAAEAAAAYAPb/AwAAAAEAAAAYAPf/AwAAAAEAAAAYAPj/AwAAAAEAAAAYAPn/AwAAAAEAAAAYAPr/AwAAAAEAAAAYAPv/AwAAAAEAAAAYAPz/AwAAAAEAAAAYAP3/AwAAAAEAAAAYAP7/AwAAAAEAAAAYAP//AwAAAAEAAAAYAAAAAwAAAAEAAAA=")
 tile_set = SubResource("TileSet_k3opg")
-format = 2
-layer_0/name = "ground"
-layer_0/tile_data = PackedInt32Array(65535, 65538, 4, 1, 131074, 4, 2, 131074, 4, 3, 131074, 4, 4, 131074, 4, 5, 131074, 4, 6, 131074, 4, 7, 131074, 4, 8, 131074, 4, 9, 131074, 4, 10, 131074, 4, 11, 131074, 4, 12, 131074, 4, 13, 131074, 4, 14, 131074, 4, 15, 131074, 4, 16, 131074, 4, 17, 131074, 4, 18, 131074, 4, 19, 131074, 4, 20, 131074, 4, 21, 131074, 4, 65536, 131074, 6, 65537, 131074, 6, 65538, 131074, 6, 65539, 131074, 6, 65540, 131074, 6, 65541, 131074, 6, 65542, 131074, 6, 65543, 131074, 6, 65544, 131074, 6, 65545, 131074, 6, 65546, 131074, 6, 65547, 131074, 6, 65548, 131074, 6, 65549, 131074, 6, 65550, 131074, 6, 65551, 131074, 6, 65552, 131074, 6, 65553, 131074, 6, 65554, 131074, 6, 65555, 131074, 6, 65556, 131074, 6, 65557, 131074, 6, 22, 131074, 4, 23, 131074, 4, 24, 131074, 4, 25, 196610, 4, 65561, 196610, 6, 65558, 131074, 6, 65559, 131074, 6, 65560, 131074, 6, 131071, 65538, 6, 0, 131074, 4)
-layer_1/name = "ground_obj"
-layer_1/tile_data = PackedInt32Array(0, 3, 1, -65536, 3, 1, -131072, 3, 1, -262144, 3, 1, -327680, 3, 1, -393216, 3, 1, -458752, 3, 1, 24, 3, 1, -65512, 3, 1, -131048, 3, 1, -196584, 3, 1, -262120, 3, 1, -327656, 3, 1, -393192, 3, 1, -458728, 3, 1, -524288, 3, 1, -524264, 3, 1, -589824, 3, 1, -655360, 3, 1, -655336, 3, 1, -589800, 3, 1, -720896, 3, 1, -786432, 3, 0, -786408, 3, 0, -720872, 3, 1)
 script = ExtResource("7_cwlpg")
 
-[node name="TileMap" type="TileMap" parent="Contents/TileMap"]
-position = Vector2(-0.799999, 0)
+[node name="Platforms" type="TileMapLayer" parent="Contents"]
+tile_map_data = PackedByteArray("AAADAP7/AwABAAMAAAAEAP7/AwACAAMAAAAFAP7/AwACAAMAAAAGAP7/AwACAAMAAAAHAP7/AwADAAMAAAARAP7/AwABAAMAAAASAP7/AwACAAMAAAATAP7/AwACAAMAAAAUAP7/AwACAAMAAAAVAP7/AwADAAMAAAAJAPz/AwABAAMAAAAKAPz/AwACAAMAAAALAPz/AwACAAMAAAAMAPz/AwACAAMAAAANAPz/AwACAAMAAAAOAPz/AwACAAMAAAAPAPz/AwADAAMAAAAEAPn/AwABAAMAAAAFAPn/AwACAAMAAAAGAPn/AwACAAMAAAAHAPn/AwADAAMAAAARAPn/AwABAAMAAAASAPn/AwACAAMAAAATAPn/AwACAAMAAAAUAPn/AwADAAMAAAA=")
 tile_set = SubResource("TileSet_k3opg")
-format = 2
-layer_0/name = "ground"
-layer_0/tile_data = PackedInt32Array(65535, 65538, 4, 1, 131074, 4, 2, 131074, 4, 3, 131074, 4, 4, 131074, 4, 5, 131074, 4, 6, 131074, 4, 7, 131074, 4, 8, 131074, 4, 9, 131074, 4, 10, 131074, 4, 11, 131074, 4, 12, 131074, 4, 13, 131074, 4, 14, 131074, 4, 15, 131074, 4, 16, 131074, 4, 17, 131074, 4, 18, 131074, 4, 19, 131074, 4, 20, 131074, 4, 21, 131074, 4, 65536, 131074, 6, 65537, 131074, 6, 65538, 131074, 6, 65539, 131074, 6, 65540, 131074, 6, 65541, 131074, 6, 65542, 131074, 6, 65543, 131074, 6, 65544, 131074, 6, 65545, 131074, 6, 65546, 131074, 6, 65547, 131074, 6, 65548, 131074, 6, 65549, 131074, 6, 65550, 131074, 6, 65551, 131074, 6, 65552, 131074, 6, 65553, 131074, 6, 65554, 131074, 6, 65555, 131074, 6, 65556, 131074, 6, 65557, 131074, 6, 22, 131074, 4, 23, 131074, 4, 24, 131074, 4, 25, 196610, 4, 65561, 196610, 6, 65558, 131074, 6, 65559, 131074, 6, 65560, 131074, 6, 131071, 65538, 6, 0, 131074, 4, -196608, 3, 1)
-layer_1/name = "ground_obj"
-layer_1/tile_data = PackedInt32Array(0, 3, 1, -65536, 3, 1, -131072, 3, 1, -196608, 3, 1, -262144, 3, 1, -327680, 3, 1, -393216, 3, 1, -458752, 3, 1, 24, 3, 1, -65512, 3, 1, -131048, 3, 1, -196584, 3, 1, -262120, 3, 1, -327656, 3, 1, -393192, 3, 1, -458728, 3, 1, -524288, 3, 1, -524264, 3, 1, -589824, 3, 1, -655360, 3, 1, -655336, 3, 1, -589800, 3, 1, -720896, 3, 1, -786432, 3, 0, -786408, 3, 0, -720872, 3, 1, -393212, 3, 1, -327675, 3, 1, -262138, 3, 1, -196601, 3, 1, -131064, 3, 1, -65527, 3, 1, 10, 3, 1, 11, 3, 1, -65524, 3, 1, -131059, 3, 1, -196594, 3, 1, -262129, 3, 1, -327664, 3, 1)
 script = ExtResource("7_cwlpg")
 
 [node name="player" parent="Contents" instance=ExtResource("1_rajt4")]
-position = Vector2(183.2, -182.8)
+position = Vector2(193, -65)
 floor_constant_speed = true
 
 [node name="SpawnPositions" type="Node2D" parent="Contents"]
 
 [node name="Marker2D" type="Marker2D" parent="Contents/SpawnPositions"]
-position = Vector2(26, -1.2)
+position = Vector2(32, -10)
 
 [node name="Marker2D7" type="Marker2D" parent="Contents/SpawnPositions"]
-position = Vector2(364, -174.4)
+position = Vector2(364, -218)
 
 [node name="Marker2D2" type="Marker2D" parent="Contents/SpawnPositions"]
-position = Vector2(42, -449.6)
+position = Vector2(42, -212)
 
 [node name="Mobs" type="Node2D" parent="Contents"]
 
 [node name="SpawnInterval" type="Timer" parent="Contents"]
 wait_time = 3.0
 
-[connection signal="obstacle_hit" from="Contents/TileMap" to="." method="_on_tile_map_obstacle_hit"]
-[connection signal="obstacle_hit" from="Contents/TileMap/TileMap" to="." method="_on_tile_map_obstacle_hit"]
+[connection signal="obstacle_hit" from="Contents/Ground" to="." method="_on_tile_map_obstacle_hit"]
+[connection signal="obstacle_hit" from="Contents/Platforms" to="." method="_on_tile_map_obstacle_hit"]
 [connection signal="points" from="Contents/player" to="." method="_on_player_points"]
 [connection signal="timeout" from="Contents/SpawnInterval" to="." method="_on_timer_timeout"]

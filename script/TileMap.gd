@@ -1,4 +1,4 @@
-extends TileMap
+extends TileMapLayer
 signal obstacle_hit
 
 func obstacle():

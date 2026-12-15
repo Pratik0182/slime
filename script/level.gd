@@ -34,12 +34,12 @@ func _on_timer_timeout():
 
 func _on_player_points():
 	label_text += 1
-	label.text = str(label_text)
+	label.text = "SCORE  %d" % label_text
 
 
 func _on_tile_map_obstacle_hit():
 	if label_text > 0:
 		label_text -= 1
-		label.text = str(label_text)
+		label.text = "SCORE  %d" % label_text
 	else:
 		get_tree().quit()
